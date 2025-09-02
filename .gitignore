@@ -1,0 +1,15 @@
+.idea/misc.xml
+.idea/modules.xml
+.idea/vcs.xml
+.idea/immutable-objects-oop-java.iml
+.idea/libraries/junit_jupiter_api.xml
+.idea/libraries/junit_jupiter_engine.xml
+lib/apiguardian-api-1.1.2.jar
+lib/junit-jupiter-api-5.11.0.jar
+lib/junit-jupiter-engine-5.11.0.jar
+lib/junit-platform-commons-1.11.0.jar
+lib/junit-platform-engine-1.11.0.jar
+lib/opentest4j-1.3.0.jar
+out/production/immutable-objects-oop-java/MojeException.class
+out/production/immutable-objects-oop-java/Rozmer.class
+out/test/immutable-objects-oop-java/RozmerTest.class
